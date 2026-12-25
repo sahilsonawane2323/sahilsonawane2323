@@ -1,13 +1,13 @@
 <h1 align="center">Hi 👋, I'm Sahil Sonawane</h1>
-<h3 align="center">A passionate problem solving.</h3>
+<h3 align="center">A passionate problem solver.</h3>
 
 - 🌱 I’m currently learning **Springboot and focus on DSA problem solving**
 
-- 📝 I regularly write articles on [I learn something new every day and try to build something with it.](I learn something new every day and try to build something with it.)
+- 📝 I regularly write articles on learning something new every day and try to build something with it 
 
 - 📫 How to reach me **sahilsonawane2323@gmail.com**
 
-- ⚡ Fun fact **I enjoy solving problems**
+
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
